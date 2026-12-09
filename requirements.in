@@ -1,0 +1,17 @@
+# Top-level dependencies for witness-sim-ai4law.
+# Lock with: uv pip compile requirements.in --python-version 3.11 --universal -o requirements.txt
+anthropic        # story generation + WitnessSim (generate_*.py, batch_sim.py)
+transformers     # Llama-3.1-8B-Instruct activations
+torch
+accelerate       # needed for device_map="auto"; missing from the README pip line
+bitsandbytes     # 4-bit loading in extract_activations.ipynb / denoise_vectors.ipynb
+scikit-learn
+scipy
+numpy
+matplotlib
+tqdm
+python-dotenv
+pypdf
+pymupdf          # batch_sim.py --docs with a .pdf imports pymupdf; missing from the README pip line
+jupyter          # the notebooks
+ipywidgets       # tqdm.notebook progress bars
